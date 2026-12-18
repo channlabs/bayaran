@@ -1,6 +1,6 @@
-# BayarKita — Aplikasi Web Pembayaran Tagihan Multi-Layanan & Pengisian Pulsa
+﻿# Bayaran — Aplikasi Web Pembayaran Tagihan Multi-Layanan & Pengisian Pulsa
 
-**BayarKita** adalah aplikasi web frontend (*client-side*) yang mensimulasikan proses pembayaran berbagai tagihan rutin masyarakat Indonesia, cicilan biaya kuliah (SPP), serta pengisian pulsa dan paket data. Seluruh data dan riwayat transaksi disimpan secara lokal di browser menggunakan `localStorage` tanpa memerlukan backend server.
+**Bayaran** adalah aplikasi web frontend (*client-side*) yang mensimulasikan proses pembayaran berbagai tagihan rutin masyarakat Indonesia, cicilan biaya kuliah (SPP), serta pengisian pulsa dan paket data. Seluruh data dan riwayat transaksi disimpan secara lokal di browser menggunakan `localStorage` tanpa memerlukan backend server.
 
 ---
 

@@ -1,17 +1,17 @@
-/**
- * BayarKita - LocalStorage State Management
+﻿/**
+ * Bayaran - LocalStorage State Management
  * Mengelola persistensi saldo simulasi, riwayat transaksi, status cicilan SPP,
  * profil user (fake login), dan preferensi tema (dark/light).
  */
 
-const STORAGE_KEY = "bayarkita_state_v1";
+const STORAGE_KEY = "Bayaran_state_v1";
 
 const DEFAULT_STATE = {
   balance: 10000000,
   theme: "light",
   userProfile: {
-    name: "Mahasiswa BayarKita",
-    email: "mahasiswa@bayarkita.id",
+    name: "Mahasiswa Bayaran",
+    email: "mahasiswa@Bayaran.id",
     defaultNim: "202310001001",
     isLoggedIn: true,
   },

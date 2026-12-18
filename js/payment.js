@@ -1,5 +1,5 @@
 ﻿/**
- * BayarKita - Unified Payment Flow & Receipt Module
+ * Bayaran - Unified Payment Flow & Receipt Module
  * Menangani pemilihan 3 metode pembayaran (VA, QRIS + timer 5 menit, Teller),
  * loading state, penyimpanan transaksi, cetak struk (window.print), & export PDF (jsPDF).
  */
@@ -233,7 +233,7 @@ const PaymentModal = {
       const qrWrap = document.getElementById("qris-canvas-wrap");
       if (typeof QRCode !== "undefined") {
         new QRCode(qrWrap, {
-          text: `BAYARKITA|${p.category}|${p.target}|${total}|${Date.now()}`,
+          text: `Bayaran|${p.category}|${p.target}|${total}|${Date.now()}`,
           width: 148,
           height: 148,
           colorDark: "#0f172a",
@@ -357,7 +357,7 @@ const PaymentModal = {
           <div class="w-12 h-12 mx-auto rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-2xl no-print">
             <i class="fa-solid fa-circle-check"></i>
           </div>
-          <p class="text-xs font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">BayarKita • Bukti Pembayaran</p>
+          <p class="text-xs font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Bayaran • Bukti Pembayaran</p>
           <h3 class="text-xl font-extrabold text-slate-900 dark:text-white">Transaksi Berhasil</h3>
           <p class="text-xs text-slate-500 dark:text-slate-400">${Utils.formatDate(trx.date)}</p>
         </div>
@@ -403,7 +403,7 @@ const PaymentModal = {
         </div>
 
         <p class="text-xs text-center text-slate-400 pt-2">
-          Struk ini adalah bukti transaksi simulasi resmi dari aplikasi BayarKita.
+          Struk ini adalah bukti transaksi simulasi resmi dari aplikasi Bayaran.
         </p>
       </div>
 
@@ -445,7 +445,7 @@ const PaymentModal = {
     doc.setFont("helvetica", "bold");
     doc.setFontSize(16);
     doc.setTextColor(15, 118, 110);
-    doc.text("BayarKita", 14, 18);
+    doc.text("Bayaran", 14, 18);
 
     doc.setFontSize(11);
     doc.setTextColor(15, 23, 42);

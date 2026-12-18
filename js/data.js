@@ -1,5 +1,5 @@
-/**
- * BayarKita - Dummy & Reference Data
+﻿/**
+ * Bayaran - Dummy & Reference Data
  * Berisi data simulasi realistis untuk PLN, PDAM, Internet, Seminar,
  * Cicilan SPP/Biaya Kuliah, Kode Tagihan UTS/UAS, Provider & Paket Data,
  * serta daftar Bank VA dan Lokasi Teller.
@@ -362,8 +362,8 @@ const TELLER_LOCATIONS = [
 
 const FAQ_ITEMS = [
   {
-    q: "Apakah transaksi di BayarKita menggunakan uang sungguhan?",
-    a: "Tidak. BayarKita adalah aplikasi simulasi frontend sepenuhnya. Semua saldo, nomor VA, QRIS, dan transaksi tersimpan secara lokal di browser Anda (localStorage).",
+    q: "Apakah transaksi di Bayaran menggunakan uang sungguhan?",
+    a: "Tidak. Bayaran adalah aplikasi simulasi frontend sepenuhnya. Semua saldo, nomor VA, QRIS, dan transaksi tersimpan secara lokal di browser Anda (localStorage).",
   },
   {
     q: "Bagaimana cara menguji fitur Tagihan & Biaya Kuliah (SPP)?",

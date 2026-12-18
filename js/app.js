@@ -1,5 +1,5 @@
-/**
- * BayarKita - Main SPA Controller
+﻿/**
+ * Bayaran - Main SPA Controller
  * Mengelola navigasi SPA, tema, toast notification, dan interaksi seluruh view.
  */
 
@@ -126,8 +126,8 @@ const App = {
     });
     document.getElementById("profile-form").addEventListener("submit", (e) => {
       e.preventDefault();
-      this.state.userProfile.name = document.getElementById("prof-name").value.trim() || "Mahasiswa BayarKita";
-      this.state.userProfile.email = document.getElementById("prof-email").value.trim() || "mahasiswa@bayarkita.id";
+      this.state.userProfile.name = document.getElementById("prof-name").value.trim() || "Mahasiswa Bayaran";
+      this.state.userProfile.email = document.getElementById("prof-email").value.trim() || "mahasiswa@Bayaran.id";
       this.state.userProfile.defaultNim = document.getElementById("prof-nim").value.trim();
       Storage.save(this.state);
       this.refreshHeaderAndDashboard();
