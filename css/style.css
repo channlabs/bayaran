@@ -1,0 +1,252 @@
+/* ==========================================================================
+   BayarKita - Custom Styles, Animations & Print Media Queries
+   ========================================================================== */
+
+:root {
+  --brand-primary: #4f46e5;
+  --brand-primary-hover: #4338ca;
+  --brand-accent: #635bff;
+  --surface-glass: rgba(255, 255, 255, 0.85);
+}
+
+.dark {
+  --surface-glass: rgba(9, 9, 11, 0.85);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family:
+    "Geist",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #f8fafc;
+}
+
+.dark body {
+  background-color: #09090b;
+  color: #f4f4f5;
+}
+
+/* Crisp dark mode surfaces & hairline borders */
+.dark .dark\:bg-slate-900,
+.dark .dark\:bg-slate-900\/90 {
+  background-color: #121215 !important;
+}
+
+.dark .dark\:bg-slate-800,
+.dark .dark\:bg-slate-800\/60,
+.dark .dark\:bg-slate-800\/70,
+.dark .dark\:bg-slate-800\/80 {
+  background-color: #1a1a1f !important;
+}
+
+.dark .dark\:border-slate-800,
+.dark .dark\:border-slate-800\/80,
+.dark .dark\:border-slate-700 {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.dark input,
+.dark select,
+.dark textarea {
+  background-color: #18181c !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  color: #f4f4f5 !important;
+}
+
+.dark input::placeholder {
+  color: #71717a !important;
+}
+
+.dark input:focus,
+.dark select:focus,
+.dark textarea:focus {
+  background-color: #1f1f24 !important;
+  border-color: #6366f1 !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: "Bricolage Grotesque", "Geist", system-ui, sans-serif;
+  font-weight: 500 !important;
+  letter-spacing: -0.02em;
+}
+
+/* Enforce Medium (500) across Geist UI text while preserving icon font weights */
+body,
+body :not(i):not([class*="fa-"]) {
+  font-weight: 500 !important;
+}
+
+/* Tabular numbers for crisp currency alignment */
+.tabular-nums,
+#dash-balance,
+#hist-total-spent,
+#spp-selected-total,
+#prev-price {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Consistent Stripe / Tailwind UI Form & Button Sizing */
+input:not([type="checkbox"]):not([type="radio"]),
+select {
+  height: 2.5rem; /* 40px */
+  border-radius: 0.5rem !important; /* 8px / rounded-lg */
+  font-size: 0.875rem !important;
+}
+
+/* Remove all drop shadows for a crisp flat-elegant look */
+*,
+*::before,
+*::after {
+  box-shadow: none !important;
+}
+
+/* Crisp Card Interaction */
+.elegant-card {
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+/* Stripe Deep Navy Balance Card */
+.metallic-card {
+  background: #0a2540;
+}
+
+.dark .metallic-card {
+  background: #111114;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.5);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.8);
+}
+
+/* Smooth Section Transition */
+.view-section {
+  animation: fadeSlideIn 0.25s ease-out forwards;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Skeleton Shimmer */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    rgba(148, 163, 184, 0.15) 25%,
+    rgba(148, 163, 184, 0.3) 50%,
+    rgba(148, 163, 184, 0.15) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Toast Animation */
+.toast-enter {
+  animation: toastIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Receipt Zigzag / Perforated Edge Effect */
+.receipt-divider {
+  border-top: 2px dashed #cbd5e1;
+}
+
+.dark .receipt-divider {
+  border-top-color: #334155;
+}
+
+/* Focus Visible Accessibility */
+:focus-visible {
+  outline: 2px solid #4f46e5;
+  outline-offset: 2px;
+}
+
+/* Safe area padding for mobile bottom nav */
+@media (max-width: 767px) {
+  body {
+    padding-bottom: 5rem;
+  }
+}
+
+/* ==========================================================================
+   Print Stylesheet - Only print the receipt area cleanly
+   ========================================================================== */
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+
+  #receipt-printable,
+  #receipt-printable * {
+    visibility: visible !important;
+  }
+
+  #receipt-printable {
+    position: fixed !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    max-width: 480px !important;
+    margin: 0 auto !important;
+    padding: 24px !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
