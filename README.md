@@ -1,6 +1,16 @@
-﻿# Bayaran — Aplikasi Web Pembayaran Tagihan Multi-Layanan & Pengisian Pulsa
+# Bayaran — Aplikasi Web Pembayaran Tagihan Multi-Layanan & Pengisian Pulsa
 
 **Bayaran** adalah aplikasi web frontend (*client-side*) yang mensimulasikan proses pembayaran berbagai tagihan rutin masyarakat Indonesia, cicilan biaya kuliah (SPP), serta pengisian pulsa dan paket data. Seluruh data dan riwayat transaksi disimpan secara lokal di browser menggunakan `localStorage` tanpa memerlukan backend server.
+
+---
+
+## Screenshot Aplikasi
+
+### Tampilan Desktop
+![Tampilan Desktop Bayaran](assets/screenshot-desktop.png)
+
+### Tampilan Mobile
+![Tampilan Mobile Bayaran](assets/screenshot-mobile.png)
 
 ---
 
